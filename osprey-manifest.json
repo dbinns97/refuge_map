@@ -1,0 +1,15 @@
+{
+ "generator": "Osprey for QGIS",
+ "version": "1.0.1",
+ "map_id": "960fbd3cbc9049ca",
+ "files": [
+  ".nojekyll",
+  "data/sdmmp_all_species_on_ref_ef3eab.js",
+  "data/sdnwr_boundary_individua_a24e2a.js",
+  "index.html",
+  "osprey-manifest.json",
+  "osprey.config.js",
+  "osprey/osprey.css",
+  "osprey/osprey.js"
+ ]
+}
